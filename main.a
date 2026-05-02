@@ -1,0 +1,57 @@
+<html style="background-color: black;">
+    <header style="background-color: black;
+                  height: 140px;">
+        <h1 style="color: white;
+                   font-size: 50px;">
+            Анимемачь-аниме онлайн
+        </h1>
+    </header>
+    <main style="background-color:
+                 white; width: 100%;
+                 height: 1950px">
+        <h1 style="text-align: center;
+                   font-size: 40px;">
+            <br> Унесённые призраками <br>
+        <img src="assets/Screenshot_1.png"
+             width="350px;">
+           </h1>
+  <h1 style="font-size: 40px"> <br> О аниме </h1>
+        <table styie= "border: 2px solid black;
+                       font-size: 35px
+                       border-collapse:collapse">
+        <tr>
+           <td style="border: 2px solid black;"> <b> Год выпуска-</b> </td> 
+           <td style="border: 2px solid black;"> 2001 </td> 
+         </tr>
+          <tr>
+             <td style="border: 2px solid black;"> <b> Автор </b> </td>
+             <td style="border: 2px solid black;">  Хаяо Миядзаки  </td>
+          </tr>
+          <tr>
+            <td style="border: 2px solid black;"> <b> Страна </b> </td>
+             <td style="border: 2px solid black;"> Япония </td>
+            </tr>
+          <tr>
+            <td style="border: 2px solid black;"> <b> Жанр </b> </td>
+             <td style="border: 2px solid black;"> фэнтези,приключения,семейный.</td>
+           </tr>
+             </table>
+           <h1 style="font-size: 40px"> Оценка</h1>
+          <h1><b style="color:#04A307;font-size 80px">8,6</b> /10-отличная оценка</h1>
+          <h1 style="font-size: 40px"> Описание</h1> 
+           <p style="font-size: 30px"> Тихиро с родителями попадает в волшебный мир, 
+             где колдунья Юбаба превращает всех в животных. Чтобы спасти близких и 
+             вернуться домой, Тихиро начинает работать в купальнях и получает 
+             новое имя — Сэн.
+  </p>
+      </main>
+      <footer style="background-color: black;
+                     height: 120px;
+                     text-align: center;
+                     color: white">
+        <h2> Автор:  <i>  Настя  </i> </h2>
+        <h3> 2026г.   </h3>
+  
+  </footer>
+  
+</html>
